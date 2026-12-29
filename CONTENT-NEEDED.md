@@ -8,7 +8,9 @@ This repository is public: keep internal school matters out of this file.
 
 ## A. Please confirm
 
-- [ ] Unified number shown in the footer
+- [ ] License and unified numbers, checked against the newest Ministry license
+- [ ] Middle School (Grades 7–9): boys, girls or both, and the opening date
+- [ ] Map pin on the Contact page (address taken from the Ministry license)
 - [ ] Arabic spelling of the leadership names and titles (`content/ar/about.yaml`)
 - [ ] Principal's welcome message: approved by the Principal
 - [ ] Academic calendar dates (`content/en/calendar.yaml`)
@@ -17,7 +19,7 @@ This repository is public: keep internal school matters out of this file.
 
 ## B. Still missing — the site cannot take enquiries until these are added
 
-- [ ] **Phone, WhatsApp, email, full address, Google Maps link, working hours** (`content/settings.yaml`)
+- [ ] **Phone, WhatsApp, email, working hours** (`content/settings.yaml`)
 - [ ] **Tuition fees 2026–2027**, full fees only (`content/en/admissions.yaml` → `fees.rows`). Discounts go on posters.
 - [ ] Careers email
 

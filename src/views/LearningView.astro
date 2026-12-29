@@ -30,7 +30,7 @@ const subnav = [
             <div class="tl-card">
               <p class="grades">{ph.grades}</p>
               <h3>{ph.name}</h3>
-              <p class="who"><Icon name="user" size={16} /> {ph.who}</p>
+              {ph.who && <p class="who"><Icon name="user" size={16} /> {ph.who}</p>}
               <Rich as="p" text={ph.text} />
             </div>
           </li>

@@ -4,18 +4,18 @@
 
 seo:
   title: "Nile International School, Riyadh"
-  description: "Nile International School in Riyadh, Saudi Arabia: boys and girls from Preschool to Grade 6, an international program in English, mathematics and programming with SPRIX of Japan, and strong Arabic, Islamic and national foundations."
+  description: "Nile International School in Riyadh, Saudi Arabia: Preschool to Grade 9, an American curriculum taught in English, mathematics and programming with SPRIX of Japan, and strong Arabic, Islamic and national foundations."
 
 hero:
   # Used when the welcome banner (brand/hero-banner.jpg) is shown:
   bannerAlt: "Nile International School, Riyadh."
-  bannerText: "Learning that gives life — for boys and girls from Preschool to Grade 6."
+  bannerText: "Learning that gives life, from Preschool to Grade 9."
   eyebrow: "Nile International School · Riyadh"
   title: "Learning that gives life."
-  text: "An international school for boys and girls from Preschool to Grade 6, where curious minds and kind hearts learn deeply, live their values and give back."
+  text: "An international school from Preschool to Grade 9, where curious minds and kind hearts learn deeply, live their values and give back."
 
 facts:
-  - { value: "Preschool – Grade 6", label: "Boys and girls" }
+  - { value: "Preschool – Grade 9", label: "Kindergarten to Middle School" }
   - { value: "25 max", label: "Learners per class" }
   - { value: "English", label: "Language of instruction" }
   - { value: "SPRIX Japan", label: "Math & programming" }
@@ -27,7 +27,7 @@ why:
   intro: "Our motto is Flow. Grow. Give. The first school years shape how children feel about learning for life, and we make them count."
   items:
     - title: "International learning"
-      text: "English language arts, mathematics, science and computing, taught in English from Kindergarten to Grade 6."
+      text: "An American curriculum: English language arts, mathematics and science taught in English, with computing as its own subject from Grade 1."
       icon: globe
     - title: "Saudi identity at the heart"
       text: "Arabic, Holy Quran and Islamic Studies, and Social Studies are core to every learner's week."
@@ -45,7 +45,7 @@ vision:
 
 journey:
   title: "The Learner Journey"
-  intro: "A clear path from the first day of Preschool to the end of Grade 6."
+  intro: "A clear path from the first day of Preschool to the end of Grade 9."
   linkLabel: "Explore the Learner Journey"
 
 tour:

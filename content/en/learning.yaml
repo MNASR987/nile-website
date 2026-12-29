@@ -1,16 +1,16 @@
 # LEARNING PAGE
 seo:
   title: "Learning"
-  description: "Learning at Nile International School, Riyadh: Kindergarten and Primary, the curriculum, identity subjects, languages, SPRIX mathematics and programming, and assessment."
+  description: "Learning at Nile International School, Riyadh: Kindergarten, Primary and Middle School, the curriculum, identity subjects, languages, SPRIX mathematics and programming, and assessment."
 
 hero:
   title: "Learning at Nile"
-  text: "A connected journey from Preschool to Grade 6, with strong Arabic, Islamic and national foundations."
+  text: "A connected journey from Preschool to Grade 9, with strong Arabic, Islamic and national foundations."
 
 journey:
-  eyebrow: "Preschool to Grade 6"
+  eyebrow: "Preschool to Grade 9"
   title: "The Learner Journey"
-  intro: "Three phases, one continuous journey — each building on the last."
+  intro: "Four phases, one continuous journey — each building on the last."
   phases:
     - name: "Kindergarten"
       grades: "Preschool – KG3"
@@ -23,12 +23,16 @@ journey:
     - name: "Upper Primary"
       grades: "Grades 4 – 6"
       who: "Boys and girls"
-      text: "Subjects deepen across English, mathematics and science, alongside Arabic, Holy Quran and Islamic Studies. Children learn to read widely, write clearly, work independently and get ready for the step up to middle school."
+      text: "Subjects deepen across English, mathematics and science, alongside Arabic, Holy Quran and Islamic Studies. Children learn to read widely, write clearly, work independently and get ready for the step up to Middle School."
+    - name: "Middle School"
+      grades: "Grades 7 – 9"
+      who: ""   # TO CONFIRM: boys, girls or both (hidden while empty)
+      text: "Students take more ownership of their learning. English, mathematics and science go deeper, alongside Arabic, Holy Quran and Islamic Studies, and Social Studies, with more research, presentation and independent study. Middle School opens in the second semester of 2026–2027."
 
 curriculum:
   title: "Our Curriculum"
   text: |
-    Nile International School follows the curriculum adopted by El-Shrouk Pioneer Academy, licensed by the Ministry of Education. In English language arts, children learn with Our Phonics World and Our Literacy World, and with Alpha Literature in Grade 6. Mathematics is taught through enVision, and computing is a subject in its own right from Grade 1 through Our Digi World.
+    Nile International School follows an American curriculum, licensed by the Ministry of Education, with the resources adopted by El-Shrouk Pioneer Academy. In English language arts, children learn with Our Phonics World and Our Literacy World, and with Alpha Literature in Grade 6. Mathematics is taught through enVision, and computing is a subject in its own right from Grade 1 through Our Digi World.
 
     Every child also studies the identity subjects required by the Ministry of Education: Arabic, Holy Quran and Islamic Studies, and Social Studies. Art and design, physical education and the Life Skills: Be Well program complete the week.
 

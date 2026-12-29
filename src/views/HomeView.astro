@@ -90,7 +90,7 @@ const news = (await getCollection('news')).sort((a, b) => +b.data.date - +a.data
             <span class="num">0{i + 1}</span>
             <h3>{p.name}</h3>
             <p class="grades">{p.grades}</p>
-            <p class="who">{p.who}</p>
+            {p.who && <p class="who">{p.who}</p>}
           </li>
         ))}
       </ol>

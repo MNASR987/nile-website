@@ -102,9 +102,9 @@ const subnav = [
         <h2 id="enq-h">{p.enquire.title}</h2>
         <p class="lead">{p.enquire.text}</p>
         <ul class="direct">
-          <li><Icon name="whatsapp" size={20} />{whatsappLink() ? <a href={whatsappLink()} rel="noopener">WhatsApp</a> : <Rich text="[TO CONFIRM: WhatsApp number]" />}</li>
-          <li><Icon name="phone" size={20} />{phone ? <a href={telLink} dir="ltr">{phone}</a> : <Rich text="[TO CONFIRM: Phone]" />}</li>
-          <li><Icon name="mail" size={20} />{email ? <a href={mailLink}>{email}</a> : <Rich text="[TO CONFIRM: Admissions email]" />}</li>
+          {whatsappLink() && <li><Icon name="whatsapp" size={20} />{whatsappLink() ? <a href={whatsappLink()} rel="noopener">WhatsApp</a> : <Rich text="[TO CONFIRM: WhatsApp number]" />}</li>}
+          {phone && <li><Icon name="phone" size={20} />{phone ? <a href={telLink} dir="ltr">{phone}</a> : <Rich text="[TO CONFIRM: Phone]" />}</li>}
+          {email && <li><Icon name="mail" size={20} />{email ? <a href={mailLink}>{email}</a> : <Rich text="[TO CONFIRM: Admissions email]" />}</li>}
         </ul>
       </div>
       <EnquiryForm lang={lang} />

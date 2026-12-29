@@ -5,7 +5,7 @@ seo:
 
 hero:
   title: "About Nile"
-  text: "An international school in Riyadh for boys and girls, from Preschool to Grade 6."
+  text: "An international school in Riyadh, from Preschool to Grade 9."
 
 welcome:
   title: "Welcome to Nile"
@@ -75,4 +75,4 @@ licensing:
   title: "Licensing"
   text: "Nile International School is licensed by the Ministry of Education of the Kingdom of Saudi Arabia."
   facts:
-    - { label: "Grades", value: "Preschool – Grade 6, boys and girls" }
+    - { label: "Grades", value: "Preschool – Grade 9" }
