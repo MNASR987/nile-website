@@ -1,0 +1,72 @@
+# LEARNING PAGE
+seo:
+  title: "Learning"
+  description: "Learning at Nile International School, Riyadh: Kindergarten and Primary, the curriculum, identity subjects, languages, SPRIX mathematics and programming, and assessment."
+
+hero:
+  title: "Learning at Nile"
+  text: "A connected journey from Preschool to Grade 6, with strong Arabic, Islamic and national foundations."
+
+journey:
+  eyebrow: "Preschool to Grade 6"
+  title: "The Learner Journey"
+  intro: "Three phases, one continuous journey — each building on the last."
+  phases:
+    - name: "Kindergarten"
+      grades: "Preschool – KG3"
+      who: "Boys and girls"
+      text: "Children learn through play, stories, songs and hands-on discovery in rooms designed for young learners. They begin reading, writing and number in English and Arabic, learn short surahs and Islamic manners, and move to Grade 1 curious and ready."
+    - name: "Lower Primary"
+      grades: "Grades 1 – 3"
+      who: "Boys and girls"
+      text: "Children build the foundations that every later year depends on: reading, writing and number, in English and Arabic. Learning is hands-on and playful, so children start school curious and confident."
+    - name: "Upper Primary"
+      grades: "Grades 4 – 6"
+      who: "Boys and girls"
+      text: "Subjects deepen across English, mathematics and science, alongside Arabic, Holy Quran and Islamic Studies. Children learn to read widely, write clearly, work independently and get ready for the step up to middle school."
+
+curriculum:
+  title: "Our Curriculum"
+  text: |
+    Nile International School follows the curriculum adopted by El-Shrouk Pioneer Academy, licensed by the Ministry of Education. In English language arts, children learn with Our Phonics World and Our Literacy World, and with Alpha Literature in Grade 6. Mathematics is taught through enVision, and computing is a subject in its own right from Grade 1 through Our Digi World.
+
+    Every child also studies the identity subjects required by the Ministry of Education: Arabic, Holy Quran and Islamic Studies, and Social Studies. Art and design, physical education and the Life Skills: Be Well program complete the week.
+
+    Lessons are active and practical. Children question, discuss, investigate and apply what they learn, because we believe understanding matters more than memorizing.
+
+identity:
+  title: "Identity Subjects"
+  intro: "Every Nile learner grows with a strong sense of faith, language and nation."
+  items:
+    - title: "Arabic"
+      text: "Children build strong reading, writing, speaking and listening skills in Arabic, and grow to love the language of the Quran and of their heritage."
+    - title: "Holy Quran & Islamic Studies"
+      text: "Children learn to recite and memorize the Holy Quran and understand its meanings, guided by Islamic principles of respect, honesty and integrity."
+    - title: "Social Studies"
+      text: "Children learn about the history, geography and culture of Saudi Arabia, and celebrate national occasions such as Saudi National Day and Founding Day."
+
+languages:
+  title: "Languages"
+  text: |
+    English is the language of instruction for the international program subjects, so children become confident readers, writers and speakers of English.
+
+    Arabic is taught as a core subject to every child, and Holy Quran and Islamic Studies are taught in Arabic. Children also learn French as an additional language, through Le Français pour tous.
+
+# Optional highlighted program (e.g. a partnership). Leave the title as a
+# [TO CONFIRM: …] note to keep this section hidden.
+stem:
+  eyebrow: "Partnership with Japan"
+  title: "Mathematics & Programming with SPRIX"
+  text: "Through El-Shrouk Pioneer Academy's partnership with SPRIX Inc. of Japan, children from Grade 1 to Grade 6 follow the SPRIX program alongside their core mathematics and computing lessons, building strong calculation skills and learning to program."
+  points:
+    - "Fundamental calculation skills"
+    - "Programming from Grade 1"
+    - "TOFAS international assessments"
+  more: "TOFAS is taken at the same time by students in more than fifty countries, so our children's progress can be compared internationally."
+
+assessment:
+  title: "Our Approach to Assessment"
+  text: |
+    Teachers check understanding every day in class, through questions, classwork and feedback, so that no child is left behind.
+
+    Every child takes an entry assessment when they join, so teaching starts from what they already know. Each semester has tests, followed by revision and semester exams. Parents meet teachers at parent–teacher conferences, and the dates for every assessment are in the academic calendar.

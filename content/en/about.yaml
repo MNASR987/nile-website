@@ -1,0 +1,76 @@
+# ABOUT PAGE
+seo:
+  title: "About Us"
+  description: "About Nile International School, Riyadh, one of the schools of El-Shrouk Pioneer Academy: welcome, vision, mission and beliefs, leadership, partnerships and licensing."
+
+hero:
+  title: "About Nile"
+  text: "An international school in Riyadh for boys and girls, from Preschool to Grade 6."
+
+welcome:
+  title: "Welcome to Nile"
+  body: |
+    Welcome to Nile International School.
+
+    When families visit us for the first time, they usually ask what their child's day will really feel like. The honest answer is simple: your child is known. Classes have no more than 25 learners, and teachers know each child's name, strengths and the things they still find hard.
+
+    Our name carries our vision: just as the Nile gives life to everything it reaches, we want learning to do the same for every child. Our students learn in English across the core subjects, and we want them to be at ease in an international setting while staying proud of who they are. That is why Arabic, the Holy Quran and Islamic Studies sit at the center of every week.
+
+    None of this works without parents. Our door is open, and we would always rather hear a concern early than late.
+
+    We look forward to meeting you when you visit our school.
+  name: "Mrs. Hajar Al-Suhaibani"
+  role: "Principal"
+
+# Optional YouTube video on the About page (e.g. a message from the Principal).
+video:
+  title: "Welcome to Nile"
+  url: ""
+
+vision:
+  title: "Vision"
+  text: "Learning that gives life."
+mission:
+  title: "Mission"
+  text: "We grow curious minds and kind hearts that learn deeply, live their values and give back."
+values:
+  title: "Our Beliefs"
+  items:
+    - title: "Every child can learn and grow."
+      text: ""
+    - title: "Kindness and respect come first."
+      text: ""
+    - title: "Curiosity opens the door to learning."
+      text: ""
+    - title: "Mistakes help us grow."
+      text: ""
+    - title: "Families and school learn together."
+      text: ""
+    - title: "What we learn, we give back."
+      text: ""
+
+leadership:
+  title: "Leadership"
+  intro: ""
+  # Add one entry per leader. Photos are optional: put the file in the
+  # "brand" folder and write its name, e.g. photo: "principal.jpg"
+  people:
+    - { name: "Mrs. Hajar Al-Suhaibani", role: "Principal", photo: "" }
+    - { name: "Mrs. Shaimaa Ma'moun", role: "Academic Principal", photo: "" }
+
+partnerships:
+  title: "Our Group & Partnerships"
+  items:
+    - title: "El-Shrouk Pioneer Academy"
+      text: "Nile International School is one of the schools of El-Shrouk Pioneer Academy, and shares its policies, curriculum and quality assurance."
+      logo: "epa-logo.png"   # file in the "brand" folder
+    - title: "SPRIX Inc. (Japan)"
+      text: "Mathematics and programming from Grade 1 to Grade 6, with the TOFAS international assessments."
+    - title: "Ministry of Education"
+      text: "Licensed by the Ministry of Education of the Kingdom of Saudi Arabia as a private school with an international program."
+
+licensing:
+  title: "Licensing"
+  text: "Nile International School is licensed by the Ministry of Education of the Kingdom of Saudi Arabia."
+  facts:
+    - { label: "Grades", value: "Preschool – Grade 6, boys and girls" }

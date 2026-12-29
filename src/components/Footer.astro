@@ -1,0 +1,86 @@
+---
+import Logo from './Logo.astro';
+import Icon from './Icon.astro';
+import Rich from './Rich.astro';
+import SocialLinks from './SocialLinks.astro';
+import { getPage, localSettings, tr, type Lang } from '../lib/content';
+import { href } from '../lib/paths';
+import { phone, email, telLink, mailLink, whatsappLink, whatsappNumber, whatsappNumber2, whatsappLink2, localNumber, socialLinks } from '../lib/contact';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ui = getPage('ui', lang);
+const settings = localSettings(lang);
+const year = new Date().getFullYear();
+const c = settings.contact;
+---
+<SocialLinks />
+<footer class="site-footer">
+  <div class="container top">
+    <div class="about">
+      <Logo light size="lg" />
+      <p>{ui.footer.tagline}</p>
+      <ul class="trust">
+        {settings.group && <li>{ui.footer.group} <strong>{settings.group}</strong></li>}
+        {ui.footer.cognia && <li>{ui.footer.cognia}</li>}
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn--gold btn--sm" href={href('/admissions/#enquire', lang)}>{ui.buttons.enquire}</a>
+        <a class="btn btn--outline-light btn--sm" href={href('/admissions/?type=tour#enquire', lang)}>{ui.buttons.bookTour}</a>
+      </div>
+    </div>
+    <nav aria-label={tr('Footer', lang)}>
+      <h2 class="f-head">{ui.footer.explore}</h2>
+      <ul class="links">
+        {[...ui.nav, ...ui.moreNav].map((i: any) => <li><a href={href(i.href, lang)}>{i.label}</a></li>)}
+      </ul>
+    </nav>
+    <div>
+      <h2 class="f-head">{ui.footer.contact}</h2>
+      <ul class="contact">
+        {c.address && <li><Icon name="pin" size={18} /><Rich text={c.address} /></li>}
+        {phone && <li><Icon name="phone" size={18} /><a href={telLink} dir="ltr">{phone}</a></li>}
+        {email && <li><Icon name="mail" size={18} /><a href={mailLink}>{email}</a></li>}
+        {whatsappLink() && <li><Icon name="whatsapp" size={18} /><span>{tr('WhatsApp', lang)}: <a href={whatsappLink()} rel="noopener" dir="ltr">{localNumber(whatsappNumber)}</a>{whatsappLink2 && <> · <a href={whatsappLink2} rel="noopener" dir="ltr">{localNumber(whatsappNumber2)}</a></>}</span></li>}
+      </ul>
+
+    </div>
+  </div>
+  <div class="bottom">
+    <div class="container bottom-inner">
+      <p class="licence">
+        <span>{settings.schoolName}, {settings.city}, {settings.country}</span>
+        {settings.licence.ministryLicenceNo && <span>{ui.footer.licence} <strong dir="ltr">{settings.licence.ministryLicenceNo}</strong></span>}
+        {settings.licence.unifiedNo && <span>{ui.footer.unified} <strong dir="ltr">{settings.licence.unifiedNo}</strong></span>}
+      </p>
+      <p>© {year} {settings.schoolName}. {ui.footer.rights} · <a href={href('/privacy/', lang)}>{tr('Privacy Policy', lang)}</a></p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer { background: var(--c-primary-deep); color: #C9D2E0; font-size: .97rem; }
+  .top { display: grid; gap: 3rem; padding-block: clamp(3.5rem, 7vw, 5.5rem); }
+  @media (min-width: 860px) { .top { grid-template-columns: 1.4fr 1fr 1.2fr; } }
+  .about p { margin-block: 1.25rem .75rem; max-width: 30rem; }
+  .trust { display: grid; gap: .3rem; margin-block-end: 1.5rem; font-size: .92rem; }
+  .trust li::before { content: '◆'; color: var(--c-accent); font-size: .6rem; margin-inline-end: .6rem; vertical-align: middle; }
+  .trust strong { color: #fff; font-weight: 600; }
+  .f-head { font: 600 .8rem/1 var(--font-body); letter-spacing: .16em; text-transform: uppercase; color: var(--c-accent); margin-block-end: 1.25rem; }
+  ul { list-style: none; padding: 0; }
+  .links { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem 1rem; }
+  a:not(.btn) { color: #E9EDF4; text-decoration: none; }
+  .bottom a { text-decoration: underline; }
+  a:not(.btn):hover { color: var(--c-accent); text-decoration: underline; }
+  .contact { display: grid; gap: .85rem; }
+  .contact li { display: flex; gap: .75rem; align-items: flex-start; }
+  .contact :global(svg) { flex-shrink: 0; margin-block-start: .3rem; color: var(--c-accent); }
+  .follow { margin-block: 2rem 1rem; }
+  .social { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .social a:not(.btn) { display: inline-block; padding: .4rem .85rem; border: 1px solid rgba(255,255,255,.22); border-radius: 999px; font-size: .9rem; }
+  .social a:not(.btn):hover { border-color: var(--c-accent); text-decoration: none; }
+  .bottom { border-block-start: 1px solid rgba(255,255,255,.1); font-size: .875rem; }
+  .bottom-inner { display: grid; gap: .5rem; padding-block: 1.5rem 6rem; }
+  @media (min-width: 860px) { .bottom-inner { padding-block-end: 1.5rem; } }
+  .licence { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+  .licence strong { color: #fff; font-weight: 600; }
+</style>

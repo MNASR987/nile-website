@@ -1,0 +1,30 @@
+# CAREERS PAGE
+seo:
+  title: "Careers"
+  description: "Careers at Nile International School, Riyadh: join our team of educators."
+
+hero:
+  title: "Careers at Nile"
+  text: "Join a team shaping confident, capable learners in Riyadh."
+
+why:
+  title: "Why work with us"
+  text: "At Nile you will teach young learners from Preschool to Grade 6, where the foundations of a child's education are laid. We value teachers who care about every child, keep learning themselves and work as a team. As one of the schools of El-Shrouk Pioneer Academy, we offer subject leadership from experienced heads of department, regular professional development and opportunities to grow."
+
+vacancies:
+  title: "Current Vacancies"
+  empty: "There are no advertised vacancies at the moment. You are welcome to send your CV for future opportunities."
+  # Add a vacancy like this (remove the # at the start of each line):
+  # - title: "Grade 3 Homeroom Teacher"
+  #   type: "Full time · Girls' section"
+  #   text: "Short description."
+  items: []
+
+apply:
+  title: "How to apply"
+  text: "Send your CV and a covering letter by email, stating the position you are applying for."
+  missing: "[TO CONFIRM: Recruitment email address]"
+
+safer:
+  title: "Safer recruitment"
+  text: "Nile International School is committed to safeguarding children. All appointments are subject to verification of identity, qualifications and references, and to the checks required by Saudi regulations."

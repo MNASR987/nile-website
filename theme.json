@@ -1,0 +1,38 @@
+{
+  "_readme": "THEME FILE — colours, fonts and logo for the whole website. Change a colour code here and every page updates.",
+  "logo": {
+    "_readme": "The logo in brand/logo.png already shows the school name, so the words below are used only for screen readers and if the logo file is removed.",
+    "wordmarkTop": "Nile",
+    "wordmarkBottom": "International School",
+    "wordmarkTopAr": "النيل",
+    "wordmarkBottomAr": "المدرسة العالمية",
+    "monogram": "N",
+    "showWordsNextToLogo": false
+  },
+  "colors": {
+    "primary": "#14275E",
+    "primaryDeep": "#0B1A45",
+    "accent": "#F26B1D",
+    "accentText": "#B4480B",
+    "accentSoft": "#FDEEE3",
+    "background": "#FFFFFF",
+    "backgroundAlt": "#F6F7FB",
+    "text": "#1A2033",
+    "textMuted": "#4E5468",
+    "border": "#E0E4EE",
+    "placeholder": "#FFF4CC",
+    "whatsapp": "#17703D",
+    "accentHover": "#F68C4E",
+    "_readme": "Navy and orange sampled from the Nile logo (brand/logo.png)."
+  },
+  "fonts": {
+    "_readme": "Heading = elegant serif; Body = clean sans-serif. The Arabic fonts are already loaded and used automatically for Arabic text.",
+    "heading": "Playfair Display Variable",
+    "body": "Inter Variable",
+    "arabicHeading": "Noto Naskh Arabic Variable",
+    "arabicBody": "IBM Plex Sans Arabic"
+  },
+  "shape": {
+    "radius": "14px"
+  }
+}
