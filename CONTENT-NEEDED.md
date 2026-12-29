@@ -5,7 +5,6 @@ Missing items are **hidden** on the website and appear automatically once added.
 This repository is public: keep internal school matters out of this file.
 
 ## Please confirm
-- [ ] Preschool fee
 - [ ] Clubs list, admissions steps, required documents and policies list
 - [ ] Privacy Policy, reviewed by management
 
