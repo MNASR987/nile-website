@@ -41,7 +41,7 @@ const news = (await getCollection('news')).sort((a, b) => +b.data.date - +a.data
   <section class="section" aria-labelledby="why">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">{tr('Nile International School', lang)}</p>
+        <p class="eyebrow">{tr('Nile International Schools', lang)}</p>
         <h2 id="why">{page.why.title}</h2>
         <Rich as="p" text={page.why.intro} />
       </div>
@@ -113,7 +113,7 @@ const news = (await getCollection('news')).sort((a, b) => +b.data.date - +a.data
       </div>
       <div class="reveal">{tourUrl
         ? <VideoEmbed url={tourUrl} title={tr('Virtual tour', lang)} />
-        : <PhotoPlaceholder photo="campus.jpg" alt={tr('Nile International School building, Riyadh', lang)} crest caption={tr('Riyadh — we look forward to welcoming you.', lang)} ratio="16 / 10" />}</div>
+        : <PhotoPlaceholder photo="campus.jpg" alt={tr('Nile International Schools building, Riyadh', lang)} crest caption={tr('Riyadh — we look forward to welcoming you.', lang)} ratio="16 / 10" />}</div>
     </div>
   </section>
 

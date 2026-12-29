@@ -1,7 +1,7 @@
 # ADMISSIONS PAGE
 seo:
   title: "Admissions"
-  description: "Admissions at Nile International School, Riyadh: who we admit, the admissions process, required documents, FAQ, enquiries and school tours."
+  description: "Admissions at Nile International Schools, Riyadh: who we admit, the admissions process, required documents, FAQ, enquiries and school tours."
 
 hero:
   title: "Admissions"
@@ -42,7 +42,7 @@ documents:
 #     - { stage: "KG1", fee: "00,000" }
 fees:
   title: "Second Semester Tuition Fees"
-  intro: "Fees for the second semester of 2026–2027, in Saudi riyals (SAR)."
+  intro: "Fees for the second semester of 2026–2027, in Saudi riyals (SAR), excluding VAT."
   columnStage: "Grade"
   columnBefore: "Before discount"
   columnFee: "Second semester (SAR)"
@@ -55,6 +55,7 @@ fees:
     - { stage: "Grade 5 – Grade 6", fee: "7,250" }
     - { stage: "Grade 7 – Grade 9 (girls)", fee: "7,850" }
   notes:
+    - "**Current offer:** up to 30% off second semester fees. See the poster below."
     - "**School bus, per semester:** SAR 2,000 one way, or SAR 2,500 both ways."
 
 offers:
@@ -73,7 +74,7 @@ faq:
     - q: "How big are the classes?"
       a: "No more than 25 learners in a class."
     - q: "Who runs the school?"
-      a: "Nile International School is one of the schools of El-Shrouk Pioneer Academy."
+      a: "Nile International Schools is one of the schools of El-Shrouk Pioneer Academy."
     - q: "What are the tuition fees?"
       a: "You will find the second semester fees in the table on this page. For the current discount and the payment schedule, please contact our admissions team."
     - q: "Do you provide school transport?"

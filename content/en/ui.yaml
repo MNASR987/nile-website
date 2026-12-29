@@ -46,7 +46,7 @@ form:
   contactBy: "Preferred contact method"
   message: "Your message (optional)"
   messageHint: "Please do not include your child's name or personal details."
-  consent: "I agree that Nile International School may use the details above to respond to my enquiry, as described in the"
+  consent: "I agree that Nile International Schools may use the details above to respond to my enquiry, as described in the"
   consentLink: "Privacy Policy"
   consentNote: "in line with the Saudi Personal Data Protection Law (PDPL)."
   required: "Required"

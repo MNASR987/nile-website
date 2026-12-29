@@ -3,14 +3,14 @@
 # hidden on the website. Replace it with the real wording when ready.
 
 seo:
-  title: "Nile International School, Riyadh"
-  description: "Nile International School in Riyadh, Saudi Arabia: Preschool to Grade 9, an American curriculum taught in English, mathematics and programming with SPRIX of Japan, and strong Arabic, Islamic and national foundations."
+  title: "Nile International Schools, Riyadh"
+  description: "Nile International Schools in Riyadh, Saudi Arabia: Preschool to Grade 9, an American curriculum taught in English, mathematics and programming with SPRIX of Japan, and strong Arabic, Islamic and national foundations."
 
 hero:
   # Used when the welcome banner (brand/hero-banner.jpg) is shown:
-  bannerAlt: "Nile International School, Riyadh."
+  bannerAlt: "Nile International Schools, Riyadh."
   bannerText: "Learning that gives life, from Preschool to Grade 9."
-  eyebrow: "Nile International School · Riyadh"
+  eyebrow: "Nile International Schools · Riyadh"
   title: "Learning that gives life."
   text: "An international school from Preschool to Grade 9, where curious minds and kind hearts learn deeply, live their values and give back."
 
@@ -57,7 +57,7 @@ tour:
 # e.g. url: "https://www.youtube.com/watch?v=XXXXXXXXXXX"
 video:
   title: "Life at Nile"
-  text: "A glimpse of learning and life at Nile International School."
+  text: "A glimpse of learning and life at Nile International Schools."
   url: ""
 
 offers:

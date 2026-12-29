@@ -41,10 +41,9 @@ const showLeadership = people.length > 1;
       <div class="letters">
         {p.messages.items.map((m: any) => (
           <article class="letter reveal">
-            {brandImage(m.photo) && <Image src={brandImage(m.photo)!} alt={m.name} width={96} height={96} densities={[1, 2]} class="letter-photo" />}
             <h3>{m.title}</h3>
             <div class="letter-body"><Rich paras text={m.body} /></div>
-            <p class="sign"><strong>{m.name}</strong><span>{m.role}</span></p>
+            <div class="signoff">{brandImage(m.photo) && <Image src={brandImage(m.photo)!} alt="" width={72} height={72} densities={[1, 2]} class="letter-photo" />}<p class="sign"><strong>{m.name}</strong><span>{m.role}</span></p></div>
           </article>
         ))}
       </div>
@@ -129,8 +128,8 @@ const showLeadership = people.length > 1;
   .letter h3 { color: var(--c-primary); margin-block-end: 1.1rem; }
   .letter-body { margin-block-end: 1.75rem; }
   .letter-body :global(p + p) { margin-block-start: .9rem; }
-  .letter .sign { margin-block-start: auto; }
-  .letter-photo { inline-size: 96px; block-size: 96px; border-radius: 50%; object-fit: cover; margin-block-end: 1.25rem; }
+  .signoff { margin-block-start: auto; display: flex; align-items: center; gap: 1rem; min-block-size: 5.25rem; }
+  .letter-photo { inline-size: 72px; block-size: 72px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
   .portrait :global(img) { box-shadow: 0 30px 60px -35px rgba(10,22,55,.55); }
   .welcome-body { margin-block: 1.5rem; font-size: 1.1rem; }
   .sign { display: grid; gap: .2rem; border-inline-start: 3px solid var(--c-accent); padding-inline-start: 1rem; }

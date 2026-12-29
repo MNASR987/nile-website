@@ -21,7 +21,7 @@ const handle = (url: string) => {
   const at = url.match(/@[\w.]+/);
   if (at) return at[0];
   const ig = url.match(/instagram\.com\/([\w.]+)/);
-  return ig ? `@${ig[1]}` : 'Nile International School';
+  return ig ? `@${ig[1]}` : 'Nile International Schools';
 };
 const items = socialLinks.filter((s) => icons[s.key]).map((s) => ({ ...s, ...icons[s.key], handle: handle(s.url) }));
 const newTab = tr('(opens in a new tab)', lang);
@@ -31,7 +31,7 @@ const newTab = tr('(opens in a new tab)', lang);
     <div class="container band">
       <div class="intro">
         <p class="eyebrow">{tr('Social media', lang)}</p>
-        <h2 id="follow-h">{tr('Follow Nile International School', lang)}</h2>
+        <h2 id="follow-h">{tr('Follow Nile International Schools', lang)}</h2>
         <p>{tr('See our students’ achievements, school events and everyday life. Tap an account to visit and follow us.', lang)}</p>
       </div>
       <ul class="cards" role="list">

@@ -12,7 +12,7 @@ export default {
 
   // true = ask Google and other search engines NOT to list the site (use until launch).
   // Change to false when the website is approved and ready for the public.
-  hideFromSearch: true,
+  hideFromSearch: false,
 
   // Google Search Console verification code (the content="..." part of the meta tag).
   googleVerification: '',

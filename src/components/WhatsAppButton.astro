@@ -7,7 +7,7 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const ui = getPage('ui', lang);
 // Until a WhatsApp number is set in content/settings.yaml, the button opens the Contact page.
-const link = whatsappLink(tr('Hello, I would like to know more about Nile International School.', lang)) || href('/contact/#whatsapp', lang);
+const link = whatsappLink(tr('Hello, I would like to know more about Nile International Schools.', lang)) || href('/contact/#whatsapp', lang);
 ---
 <div class="floating">
   <a class="wa" href={link} rel="noopener" aria-label={ui.buttons.whatsapp}>

@@ -2,12 +2,13 @@
 // Shows a photo from the "brand" folder; until one exists, shows an elegant
 // navy & gold panel (with the crest or an icon and a short phrase).
 import { Image } from 'astro:assets';
-import { brandImage, logo } from '../lib/images';
+import { brandImage, logo as mainLogo, logoWhite } from '../lib/images';
 import Pattern from './Pattern.astro';
 import Icon from './Icon.astro';
 interface Props { position?: string; photo?: string; alt?: string; ratio?: string; widths?: number[]; icon?: string; caption?: string; crest?: boolean; label?: string }
 const { position = 'center', photo, alt = '', ratio = '4 / 3', widths = [480, 800, 1200], icon, caption, crest = false } = Astro.props;
 const img = brandImage(photo);
+const logo = logoWhite ?? mainLogo; // shown on a dark panel
 ---
 {img ? (
   <Image src={img} alt={alt} widths={widths} sizes="(min-width: 900px) 50vw, 100vw" class="photo" style={`aspect-ratio:${ratio};object-position:${position}`} />

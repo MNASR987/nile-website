@@ -30,7 +30,7 @@ export const langOf = (url: URL): Lang => (/^\/ar(\/|$)/.test(url.pathname.slice
 /** The same page in the other language (used by the language switch). */
 export function switchLangPath(url: URL): { lang: Lang; path: string } {
   const lang = langOf(url);
-  const rest = url.pathname.slice(base.length).replace(/^\/ar(?=\/|$)/, '') || '/';
+  const rest = (url.pathname.slice(base.length).replace(/^\/ar(?=\/|$)/, '') || '/').replace(/^\/404.*/, '/');
   return lang === 'en' ? { lang: 'ar', path: `${base}/ar${rest === '/' ? '/' : rest}` } : { lang: 'en', path: `${base}${rest}` };
 }
 

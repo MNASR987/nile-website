@@ -1,7 +1,7 @@
 # ABOUT PAGE
 seo:
   title: "About Us"
-  description: "About Nile International School, Riyadh, one of the schools of El-Shrouk Pioneer Academy: welcome, vision, mission and beliefs, leadership, partnerships and licensing."
+  description: "About Nile International Schools, Riyadh, one of the schools of El-Shrouk Pioneer Academy: welcome, vision, mission and beliefs, leadership, partnerships and licensing."
 
 hero:
   title: "About Nile"
@@ -29,7 +29,7 @@ messages:
     - title: "How your child will learn"
       name: "Mr. Mahmoud Nasr"
       role: "Chief Academic Manager, El-Shrouk Pioneer Academy"
-      photo: ""
+      photo: "mahmoud-nasr.jpg"
       body: |
         Dear parents,
 
@@ -91,7 +91,7 @@ leadership:
   # "brand" folder and write its name, e.g. photo: "principal.jpg"
   people:
     - { name: "Dr. Mahgoub Alarabi", role: "School Director", photo: "" }
-    - { name: "Mr. Mahmoud Nasr", role: "Chief Academic Manager, El-Shrouk Pioneer Academy", photo: "" }
+    - { name: "Mr. Mahmoud Nasr", role: "Chief Academic Manager, El-Shrouk Pioneer Academy", photo: "mahmoud-nasr.jpg" }
     - { name: "Mrs. Hajar Al-Suhaibani", role: "Principal", photo: "" }
     - { name: "Ms. Shaimaa Mamoun", role: "Academic Manager", photo: "" }
 
@@ -99,7 +99,7 @@ partnerships:
   title: "Our Group & Partnerships"
   items:
     - title: "El-Shrouk Pioneer Academy"
-      text: "Nile International School is one of the schools of El-Shrouk Pioneer Academy, and shares its policies, curriculum and quality assurance."
+      text: "Nile International Schools is one of the schools of El-Shrouk Pioneer Academy, and shares its policies, curriculum and quality assurance."
       logo: "epa-logo.png"   # file in the "brand" folder
     - title: "SPRIX Inc. (Japan)"
       text: "Mathematics and programming from Grade 1 to Grade 6, with the TOFAS international assessments."
@@ -108,5 +108,5 @@ partnerships:
 
 licensing:
   title: "Licensing"
-  text: "Nile International School is licensed by the Ministry of Education of the Kingdom of Saudi Arabia."
+  text: "Nile International Schools is licensed by the Ministry of Education of the Kingdom of Saudi Arabia."
   facts: []

@@ -1,12 +1,12 @@
 ---
 title: "Privacy Policy"
-description: "How Nile International School, Riyadh collects, uses and protects personal data in line with the Saudi Personal Data Protection Law (PDPL)."
+description: "How Nile International Schools, Riyadh collects, uses and protects personal data in line with the Saudi Personal Data Protection Law (PDPL)."
 lastUpdated: "October 2026"
 ---
 
 ## 1. Who we are
 
-Nile International School, Riyadh, Saudi Arabia ("the School", "we") is the controller of the personal data collected through this website. Ministry license no. 520-20375-2.
+Nile International Schools, Riyadh, Saudi Arabia ("the School", "we") is the controller of the personal data collected through this website. Ministry license no. 520-20375-2.
 
 Contact for privacy matters: the School Administration, email **nile.edu.sa@gmail.com**, phone **+966 56 582 1029**. Address: 3511 Prince Farhan bin Saud bin Muqrin Street, Al Murabba, Riyadh 12613.
 

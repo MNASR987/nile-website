@@ -4,7 +4,7 @@ import Rich from './Rich.astro';
 import { rich } from '../lib/text';
 import { tr, langOf } from '../lib/content';
 interface Props { title: string; text?: string; eyebrow?: string }
-const { title, text, eyebrow = tr('Nile International School', langOf(Astro.url)) } = Astro.props;
+const { title, text, eyebrow = tr('Nile International Schools', langOf(Astro.url)) } = Astro.props;
 ---
 <section class="page-hero">
   <Pattern opacity={0.1} />

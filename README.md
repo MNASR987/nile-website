@@ -1,6 +1,6 @@
-# Nile International School — website
+# Nile International Schools — website
 
-Official website of Nile International School, Riyadh.
+Official website of Nile International Schools, Riyadh.
 Preview address: **https://mnasr987.github.io/nile-website/** (until the school's own domain is connected).
 
 The website rebuilds and republishes itself automatically about 2 minutes after any change is saved on GitHub.
