@@ -55,8 +55,10 @@ leadership:
   # Add one entry per leader. Photos are optional: put the file in the
   # "brand" folder and write its name, e.g. photo: "principal.jpg"
   people:
+    - { name: "Dr. Mahgoub Alarabi", role: "School Director", photo: "" }
+    - { name: "Mr. Mahmoud Nasr", role: "Chief Academic Manager, El-Shrouk Pioneer Academy", photo: "" }
+    - { name: "Ms. Shaimaa Mamoun", role: "Academic Manager", photo: "" }
     - { name: "Mrs. Hajar Al-Suhaibani", role: "Principal", photo: "" }
-    - { name: "Mrs. Shaimaa Ma'moun", role: "Academic Principal", photo: "" }
 
 partnerships:
   title: "Our Group & Partnerships"

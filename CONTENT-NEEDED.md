@@ -7,7 +7,7 @@ This site was copied from the Rowad Bloom website and rebuilt for Nile using the
 ## A. Please confirm (taken from the Cognia files)
 
 - [ ] **Unified number 7035661821** (Nile Education Company). The licenses still show the earlier number 7019279129 — which one should the website show?
-- [ ] **Leadership shown:** Principal Mrs. Hajar Al-Suhaibani and Academic Principal Mrs. Shaimaa Ma'moun. Should Dr. Mahgoub Alarabi (Academic and Administrative Leader) also appear? Check the Arabic spellings (هاجر الصهيباني، شيماء مأمون).
+- [ ] **Leadership shown:** Dr. Mahgoub Alarabi (School Director), Mr. Mahmoud Nasr (Chief Academic Manager, El-Shrouk Pioneer Academy), Ms. Shaimaa Mamoun (Academic Manager) and Mrs. Hajar Al-Suhaibani (Principal). Keep Mrs. Hajar on the site? Check the Arabic spellings.
 - [ ] **Principal's welcome** is signed by Mrs. Hajar Al-Suhaibani — she should read and approve it.
 - [ ] **Middle and high school:** the files say Nile plans Grades 7–12 from January 2027 once the license is updated. The site shows **Preschool to Grade 6 only** for now.
 - [ ] **Cognia:** nothing about accreditation is shown (the validation visit is still in progress).
