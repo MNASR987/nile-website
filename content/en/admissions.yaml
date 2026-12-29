@@ -55,7 +55,6 @@ fees:
     - { stage: "Grade 5 – Grade 6", fee: "7,250" }
     - { stage: "Grade 7 – Grade 9 (girls)", fee: "7,850" }
   notes:
-    - "**Current offer:** see the poster below for the discounted second semester fees."
     - "**School bus, per semester:** SAR 2,000 one way, or SAR 2,500 both ways."
 
 offers:
@@ -76,7 +75,7 @@ faq:
     - q: "Who runs the school?"
       a: "Nile International School is one of the schools of El-Shrouk Pioneer Academy."
     - q: "What are the tuition fees?"
-      a: "You will find the second semester fees in the table on this page, and the current discount on the poster below it. For the payment schedule, please contact our admissions team."
+      a: "You will find the second semester fees in the table on this page. For the current discount and the payment schedule, please contact our admissions team."
     - q: "Do you provide school transport?"
       a: "Yes. The school bus costs SAR 2,000 one way, or SAR 2,500 both ways, per semester. Please contact our admissions team to check the route for your area."
     - q: "When can my child start?"
