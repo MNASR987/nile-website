@@ -7,20 +7,55 @@ hero:
   title: "About Nile"
   text: "An international school in Riyadh, from Preschool to Grade 9."
 
-welcome:
+# Welcome messages, shown side by side in this order.
+# Photos are optional: put the file in "brand" and write its name.
+messages:
   title: "Welcome to Nile"
-  body: |
-    Welcome to Nile International School.
+  items:
+    - title: "Why we opened Nile"
+      name: "Dr. Mahgoub Alarabi"
+      role: "School Director"
+      photo: ""
+      body: |
+        Dear parents,
 
-    When families visit us for the first time, they usually ask what their child's day will really feel like. The honest answer is simple: your child is known. Classes have no more than 25 learners, and teachers know each child's name, strengths and the things they still find hard.
+        We opened Nile in August 2026 with a simple hope: that your children would finish the school day and look forward to the next one.
 
-    Our name carries our vision: just as the Nile gives life to everything it reaches, we want learning to do the same for every child. Our students learn in English across the core subjects, and we want them to be at ease in an international setting while staying proud of who they are. That is why Arabic, the Holy Quran and Islamic Studies sit at the center of every week.
+        Our name says what we believe. The Nile gives life to every place it reaches, and we want learning to do the same for each child and each family. Our motto puts it in three words: Flow. Grow. Give.
 
-    None of this works without parents. Our door is open, and we would always rather hear a concern early than late.
+        We keep our classes small, with no more than 25 learners, so that every child is known by name. In January 2027 we open our Middle School for girls, and our girls will be able to stay with us through Grade 9.
 
-    We look forward to meeting you when you visit our school.
-  name: "Mrs. Hajar Al-Suhaibani"
-  role: "Principal"
+        Come and visit us. You do not need an appointment, and I would be glad to meet you.
+    - title: "How your child will learn"
+      name: "Mr. Mahmoud Nasr"
+      role: "Chief Academic Manager, El-Shrouk Pioneer Academy"
+      photo: ""
+      body: |
+        Dear parents,
+
+        The first question I would ask any school is simple: how will I know that my child is really learning?
+
+        At Nile, the answer starts on the day your child joins us. An entry assessment shows us what your child already knows, so teaching begins in the right place. Tests in each semester show how your child is moving forward, and we share the results with you.
+
+        We follow an American curriculum in English, mathematics and science, together with Arabic, Holy Quran and Islamic Studies, and Social Studies. From Grade 1 to Grade 6, children also learn mathematics and programming through the SPRIX program from Japan.
+
+        Our teachers do not work alone. The academic team of El-Shrouk Pioneer Academy visits their lessons and helps them improve, as it does in all our schools.
+
+        If you have a question about your child's learning, please ask. I want to hear it.
+    - title: "Your child, every day"
+      name: "Mrs. Hajar Al-Suhaibani"
+      role: "Principal"
+      photo: ""
+      body: |
+        Dear parents,
+
+        Every morning you trust us with your children, and we take that trust seriously.
+
+        I want every child at Nile to feel safe, to be greeted by name and to know there is an adult who will listen. Kindness and respect come first here. So do our faith, our language and our country: Arabic, the Holy Quran and Islamic Studies are part of every child's week, and we celebrate our national days together.
+
+        One of our beliefs is that families and school learn together. That works best when we talk. If something worries you or your child, please tell us early, even if it seems small. You can call us, send a message or come in.
+
+        Welcome to Nile. We are happy to have your family with us.
 
 # Optional YouTube video on the About page (e.g. a message from the Principal).
 video:
@@ -57,8 +92,8 @@ leadership:
   people:
     - { name: "Dr. Mahgoub Alarabi", role: "School Director", photo: "" }
     - { name: "Mr. Mahmoud Nasr", role: "Chief Academic Manager, El-Shrouk Pioneer Academy", photo: "" }
-    - { name: "Ms. Shaimaa Mamoun", role: "Academic Manager", photo: "" }
     - { name: "Mrs. Hajar Al-Suhaibani", role: "Principal", photo: "" }
+    - { name: "Ms. Shaimaa Mamoun", role: "Academic Manager", photo: "" }
 
 partnerships:
   title: "Our Group & Partnerships"
@@ -74,5 +109,4 @@ partnerships:
 licensing:
   title: "Licensing"
   text: "Nile International School is licensed by the Ministry of Education of the Kingdom of Saudi Arabia."
-  facts:
-    - { label: "Grades", value: "Preschool – Grade 9" }
+  facts: []

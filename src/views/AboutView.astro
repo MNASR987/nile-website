@@ -35,18 +35,21 @@ const showLeadership = people.length > 1;
     </section>
   )}
 
-  <section class="section word2" id="welcome" aria-labelledby="welcome-h">
-    <div class="container split split--wide-text flip">
-      <div class="reveal">
-        <p class="eyebrow">{tr('From the Principal', lang)}</p>
-        <h2 id="welcome-h">{p.welcome.title}</h2>
-        <div class="welcome-body"><Rich paras text={p.welcome.body} /></div>
-        <p class="sign"><Rich as="strong" text={p.welcome.name} /><span>{p.welcome.role}</span></p>
+  <section class="section" id="welcome" aria-labelledby="welcome-h">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">{tr('Welcome', lang)}</p><h2 id="welcome-h">{p.messages.title}</h2></div>
+      <div class="letters">
+        {p.messages.items.map((m: any) => (
+          <article class="letter reveal">
+            {brandImage(m.photo) && <Image src={brandImage(m.photo)!} alt={m.name} width={96} height={96} densities={[1, 2]} class="letter-photo" />}
+            <h3>{m.title}</h3>
+            <div class="letter-body"><Rich paras text={m.body} /></div>
+            <p class="sign"><strong>{m.name}</strong><span>{m.role}</span></p>
+          </article>
+        ))}
       </div>
-      <div class="reveal"><PhotoPlaceholder ratio="4 / 5" photo="principal.jpg" alt={p.welcome.name} crest caption={tr('“Our door is open.”', lang)} /></div>
     </div>
   </section>
-
 
   <section class="section section--alt" id="vision" aria-labelledby="vision-h">
     <div class="container">
@@ -120,8 +123,14 @@ const showLeadership = people.length > 1;
   <CtaBand title={tr('Come and see our school for yourself', lang)} lang={lang} />
 </BaseLayout>
 <style>
-  .word2 { border-block-start: 1px solid var(--c-border); }
-  @media (min-width: 900px) { .flip > :first-child { order: 2; } .flip.split--wide-text { grid-template-columns: 1fr 1.2fr; } }
+  .letters { display: grid; gap: 1.5rem; }
+  @media (min-width: 1000px) { .letters { grid-template-columns: repeat(3, 1fr); } }
+  .letter { display: flex; flex-direction: column; border: 1px solid var(--c-border); border-block-start: 3px solid var(--c-accent); border-radius: var(--radius); padding: clamp(1.5rem, 3vw, 2rem); background: #fff; }
+  .letter h3 { color: var(--c-primary); margin-block-end: 1.1rem; }
+  .letter-body { margin-block-end: 1.75rem; }
+  .letter-body :global(p + p) { margin-block-start: .9rem; }
+  .letter .sign { margin-block-start: auto; }
+  .letter-photo { inline-size: 96px; block-size: 96px; border-radius: 50%; object-fit: cover; margin-block-end: 1.25rem; }
   .portrait :global(img) { box-shadow: 0 30px 60px -35px rgba(10,22,55,.55); }
   .welcome-body { margin-block: 1.5rem; font-size: 1.1rem; }
   .sign { display: grid; gap: .2rem; border-inline-start: 3px solid var(--c-accent); padding-inline-start: 1rem; }

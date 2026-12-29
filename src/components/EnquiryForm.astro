@@ -13,7 +13,8 @@ const msForm = settings.forms?.microsoftFormsEmbedUrl;
 const endpoint = settings.forms?.enquiryEndpoint ?? '';
 const grades = ['Preschool', 'KG1', 'KG2', 'KG3', ...Array.from({ length: 9 }, (_, i) => `Grade ${i + 1}`)];
 // What the visitor sees; the value sent to the school stays in English.
-const gradeLabel = (g: string) => (lang === 'ar' ? g.replace('Grade', 'الصف').replace('Preschool', 'التمهيدي') : g);
+const girlsOnly = (g: string) => /^Grade [789]$/.test(g);
+const gradeLabel = (g: string) => (lang === 'ar' ? g.replace('Grade', 'الصف').replace('Preschool', 'التمهيدي') : g) + (girlsOnly(g) ? ` (${t.sectionGirls})` : '');
 // The academic year starts in August: until June, the current year is still last year's start.
 const now = new Date();
 const thisYear = now.getMonth() >= 6 ? now.getFullYear() : now.getFullYear() - 1;
@@ -53,7 +54,7 @@ const years = [`${thisYear}–${thisYear + 1}`, `${thisYear + 1}–${thisYear + 
       <label for="f-grade">{t.grade} <span class="req" aria-hidden="true">*</span></label>
       <select id="f-grade" name="grade" required>
         <option value="">{t.gradeChoose}</option>
-        {grades.map((g, i) => <option value={g}>{gradeLabel(g)}</option>)}
+        {grades.map((g) => <option value={g} data-girls-only={girlsOnly(g) ? '' : undefined}>{gradeLabel(g)}</option>)}
       </select>
     </div>
     <div class="field">
@@ -102,6 +103,17 @@ const years = [`${thisYear}–${thisYear + 1}`, `${thisYear + 1}–${thisYear + 
       form.querySelector<HTMLInputElement>('input[value="School tour"]')!.checked = true;
     }
 
+    // Middle School (Grades 7-9) is for girls: not selectable when "Boys" is chosen.
+    const sectionSel = form.querySelector<HTMLSelectElement>('#f-section')!;
+    const gradeSel = form.querySelector<HTMLSelectElement>('#f-grade')!;
+    const syncGrades = () => {
+      gradeSel.querySelectorAll<HTMLOptionElement>('[data-girls-only]').forEach((o) => {
+        o.disabled = sectionSel.value === 'Boys';
+        if (o.disabled && o.selected) gradeSel.value = '';
+      });
+    };
+    sectionSel.addEventListener('change', syncGrades);
+    syncGrades();
     const errors = form.querySelector<HTMLElement>('[data-errors]')!;
     const result = form.querySelector<HTMLElement>('[data-result]')!;
     const show = (name: string) => {

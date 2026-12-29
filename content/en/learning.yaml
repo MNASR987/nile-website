@@ -26,8 +26,8 @@ journey:
       text: "Subjects deepen across English, mathematics and science, alongside Arabic, Holy Quran and Islamic Studies. Children learn to read widely, write clearly, work independently and get ready for the step up to Middle School."
     - name: "Middle School"
       grades: "Grades 7 – 9"
-      who: ""   # TO CONFIRM: boys, girls or both (hidden while empty)
-      text: "Students take more ownership of their learning. English, mathematics and science go deeper, alongside Arabic, Holy Quran and Islamic Studies, and Social Studies, with more research, presentation and independent study. Middle School opens in the second semester of 2026–2027."
+      who: "Girls"
+      text: "Students take more ownership of their learning. English, mathematics and science go deeper, alongside Arabic, Holy Quran and Islamic Studies, and Social Studies, with more research, presentation and independent study. Middle School opens with the second semester, on January 17, 2027."
 
 curriculum:
   title: "Our Curriculum"

@@ -8,7 +8,7 @@ lastUpdated: "October 2026"
 
 Nile International School, Riyadh, Saudi Arabia ("the School", "we") is the controller of the personal data collected through this website. Ministry license no. 520-20375-2.
 
-Contact for privacy matters: the School Administration. [TO CONFIRM: school email, phone and address]
+Contact for privacy matters: the School Administration, email **nile.edu.sa@gmail.com**, phone **+966 56 582 1029**. Address: 3511 Prince Farhan bin Saud bin Muqrin Street, Al Murabba, Riyadh 12613.
 
 ## 2. The personal data we collect
 
